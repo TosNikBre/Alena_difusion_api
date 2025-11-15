@@ -61,7 +61,7 @@ class StableDiffusionAPI:
             "steps": steps,
             "cfg_scale": cfg_scale,
             "sampler_name": sampler_name,
-            "seed": seed,
+            "seed": -1,
             "batch_size": batch_size,
             "n_iter": 1,
             "sampler_index": sampler_name,
@@ -149,4 +149,14 @@ class StableDiffusionAPI:
         except:
             return []
 
-
+    
+    # Пример
+#sd_api = StableDiffusionAPI()
+#success = sd_api.generate_and_save(
+#  prompt="cute puppy playing in the garden, masterpiece, high quality",
+#  output_path="E:/puppy.png",
+#  width=512,
+#  height=512,
+#  steps=50,s
+#  cfg_scale=7.5
+#    )
